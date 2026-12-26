@@ -70,6 +70,14 @@ Políticas de contribución y seguridad de la organización:
 <sub><a href="https://github.com/resilientmq/.github/blob/main/CONTRIBUTING.md">Guía de contribución</a> · <a href="https://github.com/resilientmq/.github/blob/main/SECURITY.md">Política de seguridad</a> · <a href="https://github.com/resilientmq/.github/blob/main/CODE_OF_CONDUCT.md">Código de conducta</a></sub>
 
 
+## Apoya a ResilientMQ
+
+  ResilientMQ forma parte de Didactika. Si te resulta útil, puedes apoyar su desarrollo y mantenimiento en la página de Ko-fi de Didactika.
+
+  <p align="center">
+    <a href="https://ko-fi.com/didactika"><strong>☕ Apóyanos en Ko-fi</strong></a>
+  </p>
+
 ---
 
 <p align="center">
