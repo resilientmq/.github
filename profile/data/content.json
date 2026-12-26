@@ -32,6 +32,7 @@
     "metrics": { "enabled": true },
     "contributors": { "enabled": true },
     "contributing": { "enabled": true },
+    "donations": { "enabled": true, "url": "https://ko-fi.com/didactika" },
     "founders": { "enabled": false }
   },
 
@@ -117,6 +118,14 @@
       ]
     },
 
+    "donations": {
+      "heading": { "en": "Support ResilientMQ", "es": "Apoya a ResilientMQ" },
+      "body": {
+        "en": "ResilientMQ is part of Didactika. If it is useful to you, you can support its development and maintenance on the Ko-fi page of Didactika.",
+        "es": "ResilientMQ forma parte de Didactika. Si te resulta útil, puedes apoyar su desarrollo y mantenimiento en la página de Ko-fi de Didactika."
+      },
+      "button": { "en": "Support us on Ko-fi", "es": "Apóyanos en Ko-fi" }
+    },
     "footer": {
       "en": "Reliable messaging, explicit failure handling",
       "es": "Mensajería fiable, gestión explícita de fallos"
