@@ -31,41 +31,36 @@ It keeps retry policy, dead-letter routing, idempotency and event lifecycle stat
 
 ## Projects
 
-<table>
-<tr>
-<td width="100%" valign="top" align="center">
-<p>&nbsp;</p>
-<h3><a href="https://github.com/resilientmq/.github/blob/main/profile/projects/npm.md">Runtime packages</a></h3>
-<p>The messaging engine and storage integrations published on npm.</p>
-<p><a href="https://github.com/resilientmq/.github/blob/main/profile/projects/npm.md"><b>3</b> published</a></p>
-<p><sub><b>Published:</b> Install it from npm.</sub></p>
-<p>&nbsp;</p>
-</td>
-</tr>
-</table>
+<p align="center">
+<a href="https://github.com/resilientmq/.github/blob/main/profile/projects/npm.md"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/card-npm-narrow-en-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/card-npm-narrow-en-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/card-npm-en-dark.svg"><img alt="Runtime packages: 3 packages, 3 published" src="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/card-npm-en-light.svg" width="560"></picture></a>
+</p>
 
 ## By the numbers
 
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/languages-en-dark.svg">
-  <img alt="Code by language" src="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/languages-en-light.svg" width="48%">
-</picture>
+  <img alt="Code by language" src="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/languages-en-light.svg" width="408">
+</picture>&nbsp;&nbsp;&nbsp;&nbsp;
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/licenses-en-dark.svg">
-  <img alt="Repositories by license" src="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/licenses-en-light.svg" width="48%">
+  <img alt="Repositories by license" src="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/licenses-en-light.svg" width="408">
 </picture>
 </p>
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/activity-en-dark.svg">
   <img alt="Weekly commits, last 52 weeks" src="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/activity-en-light.svg" width="100%">
 </picture>
+</p>
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/weekday-en-dark.svg">
   <img alt="Commits by day of week" src="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/weekday-en-light.svg" width="100%">
 </picture>
+</p>
 
 ## Contributors
 
