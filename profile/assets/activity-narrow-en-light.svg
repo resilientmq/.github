@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="170" viewBox="0 0 360 170" role="img">
+<rect width="360" height="170" fill="#ffffff"/>
+<style>
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes rise{from{opacity:0;transform:translateY(9px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes draw{to{stroke-dashoffset:0}}
+.bar{transform-box:fill-box;transform-origin:left center;animation:grow .9s cubic-bezier(.22,1,.36,1) var(--d,0s) both}
+.rise{animation:rise .7s cubic-bezier(.22,1,.36,1) var(--d,0s) both}
+.fade{animation:fade .8s ease-out var(--d,0s) both}
+.draw{animation:draw 1.7s ease-out .1s both}
+@media (prefers-reduced-motion:reduce){
+.bar,.rise,.fade,.draw{animation:none;transform:none;opacity:1;stroke-dashoffset:0}
+}
+</style>
+<g>
+<text x="0" y="16" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#0b0b0b" text-anchor="start">Weekly commits, last 52 weeks</text>
+<line x1="40" y1="142" x2="352" y2="142" stroke="#e1e0d9" stroke-width="1"/>
+<text x="32" y="146" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#898781" text-anchor="end">0</text>
+<line x1="40" y1="90" x2="352" y2="90" stroke="#e1e0d9" stroke-width="1"/>
+<text x="32" y="94" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#898781" text-anchor="end">10</text>
+<line x1="40" y1="38" x2="352" y2="38" stroke="#e1e0d9" stroke-width="1"/>
+<text x="32" y="42" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#898781" text-anchor="end">20</text>
+<path class="fade" style="--d:.5s" d="M40.0,142.0L45.0,142.0L50.1,142.0L55.1,142.0L60.1,142.0L65.2,142.0L70.2,142.0L75.2,142.0L80.3,142.0L85.3,142.0L90.3,126.4L95.4,142.0L100.4,142.0L105.4,142.0L110.5,142.0L115.5,142.0L120.5,131.6L125.5,142.0L130.6,136.8L135.6,142.0L140.6,84.8L145.7,142.0L150.7,74.4L155.7,136.8L160.8,100.4L165.8,95.2L170.8,126.4L175.9,142.0L180.9,142.0L185.9,142.0L191.0,142.0L196.0,142.0L201.0,142.0L206.1,142.0L211.1,142.0L216.1,142.0L221.2,142.0L226.2,142.0L231.2,142.0L236.3,142.0L241.3,142.0L246.3,142.0L251.4,142.0L256.4,131.6L261.4,142.0L266.5,53.6L271.5,142.0L276.5,142.0L281.5,136.8L286.6,142.0L291.6,136.8L296.6,136.8L301.7,142.0L306.7,136.8L311.7,136.8L316.8,142.0L321.8,142.0L326.8,142.0L331.9,142.0L336.9,136.8L341.9,136.8L347.0,142.0L352.0,142.0L352.0,142L40.0,142Z" fill="rgba(204,77,0,0.14)"/>
+<path class="draw" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" d="M40.0,142.0L45.0,142.0L50.1,142.0L55.1,142.0L60.1,142.0L65.2,142.0L70.2,142.0L75.2,142.0L80.3,142.0L85.3,142.0L90.3,126.4L95.4,142.0L100.4,142.0L105.4,142.0L110.5,142.0L115.5,142.0L120.5,131.6L125.5,142.0L130.6,136.8L135.6,142.0L140.6,84.8L145.7,142.0L150.7,74.4L155.7,136.8L160.8,100.4L165.8,95.2L170.8,126.4L175.9,142.0L180.9,142.0L185.9,142.0L191.0,142.0L196.0,142.0L201.0,142.0L206.1,142.0L211.1,142.0L216.1,142.0L221.2,142.0L226.2,142.0L231.2,142.0L236.3,142.0L241.3,142.0L246.3,142.0L251.4,142.0L256.4,131.6L261.4,142.0L266.5,53.6L271.5,142.0L276.5,142.0L281.5,136.8L286.6,142.0L291.6,136.8L296.6,136.8L301.7,142.0L306.7,136.8L311.7,136.8L316.8,142.0L321.8,142.0L326.8,142.0L331.9,142.0L336.9,136.8L341.9,136.8L347.0,142.0L352.0,142.0" fill="none" stroke="#CC4D00" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="40" y1="142" x2="352" y2="142" stroke="#c3c2b7" stroke-width="1"/>
+<text x="40" y="162" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#898781" text-anchor="start">Dec</text>
+<text x="145.67741935483872" y="162" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#898781" text-anchor="middle">Mar</text>
+<text x="246.32258064516128" y="162" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#898781" text-anchor="middle">Jul</text>
+<text x="352" y="162" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#898781" text-anchor="end">Dec</text>
+</g>
+</svg>

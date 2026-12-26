@@ -16,10 +16,7 @@
   <a href="https://github.com/resilientmq">EN</a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/stats-es-dark.svg">
-  <img alt="Organisation statistics" src="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/stats-es-light.svg" width="100%">
-</picture>
+<picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/stats-es-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/stats-narrow-es-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/stats-narrow-es-light.svg"><img alt="Organisation statistics" src="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/stats-es-light.svg" width="100%"></picture>
 
 ## Qué construimos
 
@@ -32,7 +29,7 @@ Mantiene las políticas de reintento, el enrutamiento a dead-letter, la idempote
 ## Proyectos
 
 <p align="center">
-<a href="https://github.com/resilientmq/.github/blob/main/profile/projects/npm.es.md"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/card-npm-narrow-es-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/card-npm-narrow-es-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/card-npm-es-dark.svg"><img alt="Paquetes de ejecución: 3 paquetes, 3 publicados" src="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/card-npm-es-light.svg" width="560"></picture></a>
+<a href="https://github.com/resilientmq/.github/blob/main/profile/projects/npm.es.md"><picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/card-npm-es-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/card-npm-narrow-es-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/card-npm-narrow-es-light.svg"><img alt="Paquetes de ejecución: 3 paquetes, 3 publicados" src="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/card-npm-es-light.svg" width="560"></picture></a>
 </p>
 
 ## En cifras
@@ -49,17 +46,11 @@ Mantiene las políticas de reintento, el enrutamiento a dead-letter, la idempote
 </p>
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/activity-es-dark.svg">
-  <img alt="Commits semanales, últimas 52 semanas" src="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/activity-es-light.svg" width="100%">
-</picture>
+<picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/activity-es-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/activity-narrow-es-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/activity-narrow-es-light.svg"><img alt="Commits semanales, últimas 52 semanas" src="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/activity-es-light.svg" width="100%"></picture>
 </p>
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/weekday-es-dark.svg">
-  <img alt="Commits por día de la semana" src="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/weekday-es-light.svg" width="100%">
-</picture>
+<picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/weekday-es-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/weekday-narrow-es-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/weekday-narrow-es-light.svg"><img alt="Commits por día de la semana" src="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/weekday-es-light.svg" width="100%"></picture>
 </p>
 
 ## Colaboradores
