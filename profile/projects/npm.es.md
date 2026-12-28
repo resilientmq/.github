@@ -1,7 +1,7 @@
 <!--
   GENERATED FILE — DO NOT EDIT.
   Rendered from profile/data/content.json + the GitHub API by
-  profile-generator. Last generated: 2026-12-27
+  profile-generator. Last generated: 2026-12-28
 -->
 
 <a href="https://github.com/resilientmq/.github/blob/main/profile/projects/npm.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/tab-en-off-dark.svg"><img alt="EN" src="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/tab-en-off-light.svg" height="32"></picture></a><a href="https://github.com/resilientmq/.github/blob/main/profile/projects/npm.es.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/tab-es-on-dark.svg"><img alt="ES" src="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/tab-es-on-light.svg" height="32"></picture></a>
@@ -20,9 +20,9 @@ El motor de mensajería y sus integraciones de persistencia publicadas en npm.
 
 | Paquete | Qué hace | Última | Instalar |
 |:--|:--|:-:|:--|
-| <a href="#resilientmqcore"><b>@resilientmq/core</b></a> | Motor principal de procesamiento de eventos RabbitMQ con middleware, políticas de reintento, dead-letter,… | <a href="https://github.com/resilientmq/core/releases/tag/v3.0.2">v3.0.2</a> | <code>npm install @resilientmq/core</code> |
-| <a href="#resilientmqmongoose-connector"><b>@resilientmq/mongoose-connector</b></a> | Persistencia en MongoDB mediante Mongoose, con seguimiento del estado de eventos, serializadores y un ciclo… | <a href="https://github.com/resilientmq/mongoose-connector/releases/tag/v3.0.1">v3.0.1</a> | <code>npm install @resilientmq/mongoose-connector</code> |
-| <a href="#resilientmqprisma-connector"><b>@resilientmq/prisma-connector</b></a> | Persistencia Prisma para ResilientMQ con esquemas adaptados al proveedor, leases atómicos de inbox, claims… | <a href="https://github.com/resilientmq/prisma-connector/releases/tag/v0.1.2">v0.1.2</a> | <code>npm install @resilientmq/prisma-connector</code> |
+| <a href="#resilientmqcore"><b>@resilientmq/core</b></a> | Motor principal de procesamiento de eventos RabbitMQ con middleware, políticas de reintento, dead-letter,… | <a href="https://github.com/resilientmq/core/releases/tag/v3.0.3">v3.0.3</a> | <code>npm install @resilientmq/core</code> |
+| <a href="#resilientmqmongoose-connector"><b>@resilientmq/mongoose-connector</b></a> | Persistencia en MongoDB mediante Mongoose, con seguimiento del estado de eventos, serializadores y un ciclo… | <a href="https://github.com/resilientmq/mongoose-connector/releases/tag/v3.1.0">v3.1.0</a> | <code>npm install @resilientmq/mongoose-connector</code> |
+| <a href="#resilientmqprisma-connector"><b>@resilientmq/prisma-connector</b></a> | Persistencia Prisma para ResilientMQ con esquemas adaptados al proveedor, leases atómicos de inbox, claims… | <a href="https://github.com/resilientmq/prisma-connector/releases/tag/v0.1.3">v0.1.3</a> | <code>npm install @resilientmq/prisma-connector</code> |
 
 ---
 

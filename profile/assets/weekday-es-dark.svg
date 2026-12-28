@@ -20,25 +20,25 @@
 </style>
 <text x="0" y="16" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="start">Commits por día de la semana</text>
 <line x1="0" y1="126" x2="880" y2="126" stroke="#383835" stroke-width="1"/>
-<path class="column" style="--d:0.00s" d="M30.857142857142854,126V65.2Q30.857142857142854,60.2 35.857142857142854,60.2H89.85714285714286Q94.85714285714286,60.2 94.85714285714286,65.2V126Z" fill="#FF7021" fill-opacity="0.5"/>
-<text x="62.857142857142854" y="54.2" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c3c2b7" text-anchor="middle">16</text>
+<path class="column" style="--d:0.00s" d="M30.857142857142854,126V57.0Q30.857142857142854,52.0 35.857142857142854,52.0H89.85714285714286Q94.85714285714286,52.0 94.85714285714286,57.0V126Z" fill="#FF7021"/>
+<text x="62.857142857142854" y="46.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c3c2b7" text-anchor="middle">22</text>
 <text x="62.857142857142854" y="144" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">lun</text>
-<path class="column" style="--d:0.07s" d="M156.57142857142856,126V57.0Q156.57142857142856,52.0 161.57142857142856,52.0H215.57142857142856Q220.57142857142856,52.0 220.57142857142856,57.0V126Z" fill="#FF7021"/>
-<text x="188.57142857142856" y="46.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c3c2b7" text-anchor="middle">18</text>
+<path class="column" style="--d:0.07s" d="M156.57142857142856,126V70.5Q156.57142857142856,65.5 161.57142857142856,65.5H215.57142857142856Q220.57142857142856,65.5 220.57142857142856,70.5V126Z" fill="#FF7021" fill-opacity="0.5"/>
+<text x="188.57142857142856" y="59.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c3c2b7" text-anchor="middle">18</text>
 <text x="188.57142857142856" y="144" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">mar</text>
-<path class="column" style="--d:0.14s" d="M282.2857142857143,126V98.1Q282.2857142857143,93.1 287.2857142857143,93.1H341.2857142857143Q346.2857142857143,93.1 346.2857142857143,98.1V126Z" fill="#FF7021" fill-opacity="0.5"/>
-<text x="314.2857142857143" y="87.1" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c3c2b7" text-anchor="middle">8</text>
+<path class="column" style="--d:0.14s" d="M282.2857142857143,126V104.1Q282.2857142857143,99.1 287.2857142857143,99.1H341.2857142857143Q346.2857142857143,99.1 346.2857142857143,104.1V126Z" fill="#FF7021" fill-opacity="0.5"/>
+<text x="314.2857142857143" y="93.1" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c3c2b7" text-anchor="middle">8</text>
 <text x="314.2857142857143" y="144" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">mié</text>
-<path class="column" style="--d:0.21s" d="M407.99999999999994,126V61.1Q407.99999999999994,56.1 412.99999999999994,56.1H466.99999999999994Q471.99999999999994,56.1 471.99999999999994,61.1V126Z" fill="#FF7021" fill-opacity="0.5"/>
-<text x="439.99999999999994" y="50.1" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c3c2b7" text-anchor="middle">17</text>
+<path class="column" style="--d:0.21s" d="M407.99999999999994,126V73.8Q407.99999999999994,68.8 412.99999999999994,68.8H466.99999999999994Q471.99999999999994,68.8 471.99999999999994,73.8V126Z" fill="#FF7021" fill-opacity="0.5"/>
+<text x="439.99999999999994" y="62.8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c3c2b7" text-anchor="middle">17</text>
 <text x="439.99999999999994" y="144" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">jue</text>
-<path class="column" style="--d:0.28s" d="M533.7142857142857,126V73.4Q533.7142857142857,68.4 538.7142857142857,68.4H592.7142857142857Q597.7142857142857,68.4 597.7142857142857,73.4V126Z" fill="#FF7021" fill-opacity="0.5"/>
-<text x="565.7142857142857" y="62.4" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c3c2b7" text-anchor="middle">14</text>
+<path class="column" style="--d:0.28s" d="M533.7142857142857,126V83.9Q533.7142857142857,78.9 538.7142857142857,78.9H592.7142857142857Q597.7142857142857,78.9 597.7142857142857,83.9V126Z" fill="#FF7021" fill-opacity="0.5"/>
+<text x="565.7142857142857" y="72.9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c3c2b7" text-anchor="middle">14</text>
 <text x="565.7142857142857" y="144" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">vie</text>
-<path class="column" style="--d:0.35s" d="M659.4285714285714,126V118.7Q659.4285714285714,113.7 664.4285714285714,113.7H718.4285714285714Q723.4285714285714,113.7 723.4285714285714,118.7V126Z" fill="#FF7021" fill-opacity="0.5"/>
-<text x="691.4285714285714" y="107.7" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c3c2b7" text-anchor="middle">3</text>
+<path class="column" style="--d:0.35s" d="M659.4285714285714,126V120.9Q659.4285714285714,115.9 664.4285714285714,115.9H718.4285714285714Q723.4285714285714,115.9 723.4285714285714,120.9V126Z" fill="#FF7021" fill-opacity="0.5"/>
+<text x="691.4285714285714" y="109.9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c3c2b7" text-anchor="middle">3</text>
 <text x="691.4285714285714" y="144" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">sáb</text>
-<path class="column" style="--d:0.42s" d="M785.1428571428571,126V110.4Q785.1428571428571,105.4 790.1428571428571,105.4H844.1428571428571Q849.1428571428571,105.4 849.1428571428571,110.4V126Z" fill="#FF7021" fill-opacity="0.5"/>
-<text x="817.1428571428571" y="99.4" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c3c2b7" text-anchor="middle">5</text>
+<path class="column" style="--d:0.42s" d="M785.1428571428571,126V114.2Q785.1428571428571,109.2 790.1428571428571,109.2H844.1428571428571Q849.1428571428571,109.2 849.1428571428571,114.2V126Z" fill="#FF7021" fill-opacity="0.5"/>
+<text x="817.1428571428571" y="103.2" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c3c2b7" text-anchor="middle">5</text>
 <text x="817.1428571428571" y="144" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">dom</text>
 </svg>
