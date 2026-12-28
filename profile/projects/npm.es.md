@@ -20,9 +20,9 @@ El motor de mensajería y sus integraciones de persistencia publicadas en npm.
 
 | Paquete | Qué hace | Última | Instalar |
 |:--|:--|:-:|:--|
-| <a href="#resilientmqcore"><b>@resilientmq/core</b></a> | Motor principal de procesamiento de eventos RabbitMQ con middleware, políticas de reintento, dead-letter,… | <a href="https://github.com/resilientmq/core/releases/tag/v3.0.3">v3.0.3</a> | <code>npm install @resilientmq/core</code> |
-| <a href="#resilientmqmongoose-connector"><b>@resilientmq/mongoose-connector</b></a> | Persistencia en MongoDB mediante Mongoose, con seguimiento del estado de eventos, serializadores y un ciclo… | <a href="https://github.com/resilientmq/mongoose-connector/releases/tag/v3.1.0">v3.1.0</a> | <code>npm install @resilientmq/mongoose-connector</code> |
-| <a href="#resilientmqprisma-connector"><b>@resilientmq/prisma-connector</b></a> | Persistencia Prisma para ResilientMQ con esquemas adaptados al proveedor, leases atómicos de inbox, claims… | <a href="https://github.com/resilientmq/prisma-connector/releases/tag/v0.1.3">v0.1.3</a> | <code>npm install @resilientmq/prisma-connector</code> |
+| <a href="#resilientmqcore"><b>@resilientmq/core</b></a> | Motor principal de procesamiento de eventos RabbitMQ con middleware, políticas de reintento, dead-letter,… | <a href="https://github.com/resilientmq/core/releases/tag/v3.0.5">v3.0.5</a> | <code>npm install @resilientmq/core</code> |
+| <a href="#resilientmqmongoose-connector"><b>@resilientmq/mongoose-connector</b></a> | Persistencia en MongoDB mediante Mongoose, con seguimiento del estado de eventos, serializadores y un ciclo… | <a href="https://github.com/resilientmq/mongoose-connector/releases/tag/v3.1.1">v3.1.1</a> | <code>npm install @resilientmq/mongoose-connector</code> |
+| <a href="#resilientmqprisma-connector"><b>@resilientmq/prisma-connector</b></a> | Persistencia Prisma para ResilientMQ con esquemas adaptados al proveedor, leases atómicos de inbox, claims… | <a href="https://github.com/resilientmq/prisma-connector/releases/tag/v0.1.5">v0.1.5</a> | <code>npm install @resilientmq/prisma-connector</code> |
 
 ---
 
