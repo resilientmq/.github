@@ -20,7 +20,7 @@ The messaging engine and storage integrations published on npm.
 
 | Package | What it does | Latest | Install |
 |:--|:--|:-:|:--|
-| <a href="#resilientmqcore"><b>@resilientmq/core</b></a> | Core RabbitMQ event-processing engine with middleware, retry policies, dead-letter handling, idempotent… | <a href="https://github.com/resilientmq/core/releases/tag/v3.0.5">v3.0.5</a> | <code>npm install @resilientmq/core</code> |
+| <a href="#resilientmqcore"><b>@resilientmq/core</b></a> | Core RabbitMQ event-processing engine with middleware, retry policies, dead-letter handling, idempotent… | <a href="https://github.com/resilientmq/core/releases/tag/v3.1.0">v3.1.0</a> | <code>npm install @resilientmq/core</code> |
 | <a href="#resilientmqmongoose-connector"><b>@resilientmq/mongoose-connector</b></a> | MongoDB-backed persistence through Mongoose, with event state tracking, serializer support and a shared… | <a href="https://github.com/resilientmq/mongoose-connector/releases/tag/v3.1.2">v3.1.2</a> | <code>npm install @resilientmq/mongoose-connector</code> |
 | <a href="#resilientmqprisma-connector"><b>@resilientmq/prisma-connector</b></a> | Prisma persistence for ResilientMQ with provider-aware schemas, atomic inbox leases, distributed outbox… | <a href="https://github.com/resilientmq/prisma-connector/releases/tag/v0.1.5">v0.1.5</a> | <code>npm install @resilientmq/prisma-connector</code> |
 
