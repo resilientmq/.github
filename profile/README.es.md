@@ -2,7 +2,7 @@
   GENERATED FILE — DO NOT EDIT.
   Rendered from profile/data/content.json + the GitHub API by
   profile-generator, on a schedule. Edit the JSON, not this.
-  Last generated: 2026-12-31
+  Last generated: 2027-01-01
 -->
 
 <a href="https://github.com/resilientmq"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/tab-en-off-dark.svg"><img alt="EN" src="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/tab-en-off-light.svg" height="32"></picture></a><a href="https://github.com/resilientmq/.github/blob/main/profile/README.es.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/tab-es-on-dark.svg"><img alt="ES" src="https://raw.githubusercontent.com/resilientmq/.github/main/profile/assets/tab-es-on-light.svg" height="32"></picture></a>
@@ -86,5 +86,5 @@ Políticas de contribución y seguridad de la organización:
 
 <p align="center">
   <em>Mensajería fiable, gestión explícita de fallos</em><br>
-  <sub>Actualizado 2026-12-31 · generado con <a href="https://github.com/resilientmq/profile-generator/blob/main/generate-profile.mjs">profile-generator</a></sub>
+  <sub>Actualizado 2027-01-01 · generado con <a href="https://github.com/resilientmq/profile-generator/blob/main/generate-profile.mjs">profile-generator</a></sub>
 </p>
